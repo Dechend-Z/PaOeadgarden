@@ -161,13 +161,7 @@
             preventNavLinks.forEach(link => {
                 link.addEventListener('click', function(e) {
                     e.preventDefault();
-                    // Optional: Add some visual feedback or scroll to relevant section
-                    // For now, we'll just show a subtle notification
-                    const originalText = this.textContent;
-                    this.textContent = 'อยู่ในหน้านี้';
-                    setTimeout(() => {
-                        this.textContent = originalText;
-                    }, 2000);
+                    // Just prevent navigation, no visual feedback needed
                 });
             });
 
